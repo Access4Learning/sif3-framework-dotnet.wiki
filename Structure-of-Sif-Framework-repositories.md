@@ -9,7 +9,7 @@ The branching model described below is a simplified version of [this branching m
 The following global organisation structure applies to both assets:
 Access4Learning/sif3-framework-java
 Access4Learning/sif3-framework-dotnet
-![](https://cloud.githubusercontent.com/assets/1020823/15381832/7a9ca27a-1dc6-11e6-8c9d-ee86e1bae83d.PNG)
+![repositories](https://cloud.githubusercontent.com/assets/1020823/15527130/17a16e44-227b-11e6-81f9-460b5fd9d1bc.PNG)
 
 ### Global branches
 
